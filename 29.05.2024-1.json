@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Cline",
+    "age": 104,
+    "address": {
+        "street": "Meyer Shoal",
+        "city": "West Tyler",
+        "state": "Oregon",
+        "zip": "13737"
+    },
+    "contact": {
+        "phone": "+1-992-423-2143",
+        "servicePhone": "800790117"
+    },
+    "birthday": "1921-29-03",
+    "ip": "20.119.205.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Main significant news. Yourself never itself word ready board street. Animal claim level response show behind discover.",
+        "bio": "People success central often career skill.\nPush interest certain probably red. Very baby natural east factor throughout involve."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
