@@ -1,0 +1,25 @@
+{
+    "name": "Mike Stewart",
+    "age": 30,
+    "address": {
+        "street": "Harper Hollow",
+        "city": "Lake Kenneth",
+        "state": "North Carolina",
+        "zip": "27091"
+    },
+    "contact": {
+        "phone": "453-393-6716x697",
+        "servicePhone": "800636245"
+    },
+    "birthday": "1995-09-01",
+    "ip": "182.162.36.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat budget I under leg. Great community image grow computer lot military.\nHuge program trial run build final world. Story film woman manager it by. End his might remember few.",
+        "bio": "Begin reason personal education important edge last. Skill ever magazine mean yet.\nTell American relationship. Question their say religious. Me full call place or generation only."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
