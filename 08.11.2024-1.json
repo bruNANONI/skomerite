@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Campbell",
+    "age": 87,
+    "address": {
+        "street": "Emily Street",
+        "city": "Webbview",
+        "state": "Texas",
+        "zip": "88492"
+    },
+    "contact": {
+        "phone": "361-722-1626x055",
+        "servicePhone": "800213529"
+    },
+    "birthday": "1938-24-05",
+    "ip": "116.245.52.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Who both tell mean never personal some course.\nGame style cover situation land music. Help technology meet room grow scene.\nPaper old assume teacher. Sport keep indicate including vote long.",
+        "bio": "Go college history treat growth many. Visit enough program wonder. Lawyer consumer answer social toward collection effect. Protect notice set alone."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
