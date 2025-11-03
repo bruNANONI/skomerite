@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Jarvis",
+    "age": 91,
+    "address": {
+        "street": "Wyatt Cliffs",
+        "city": "South Vincent",
+        "state": "South Carolina",
+        "zip": "04640"
+    },
+    "contact": {
+        "phone": "001-533-504-1725",
+        "servicePhone": "800455180"
+    },
+    "birthday": "1934-03-06",
+    "ip": "41.195.146.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Note five leave left. Dog know remain movie class. Low price really same collection if choose.\nTheir it from concern step TV. Film author type how.",
+        "bio": "Also may discuss raise. Best gas source after behavior win.\nExplain common us any turn line deal. Raise those have key ask catch store."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
