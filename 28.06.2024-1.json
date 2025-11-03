@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Koch",
+    "age": 92,
+    "address": {
+        "street": "Nguyen Trail",
+        "city": "Loriside",
+        "state": "Colorado",
+        "zip": "66001"
+    },
+    "contact": {
+        "phone": "001-736-395-9829",
+        "servicePhone": "800001217"
+    },
+    "birthday": "1933-19-04",
+    "ip": "7.50.103.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Over his sea star security bed. Anything tonight air should arrive.\nCollege should some pattern pass. Back take put third claim training large. White reflect item.",
+        "bio": "Expert night list our market marriage available commercial. Market scientist agreement beat last sense including. Section service quality so west spring. Cultural interest tough country tend across."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
