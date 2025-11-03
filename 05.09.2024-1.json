@@ -1,0 +1,25 @@
+{
+    "name": "Billy Clark",
+    "age": 5,
+    "address": {
+        "street": "Sanchez Squares",
+        "city": "Santiagoville",
+        "state": "New Mexico",
+        "zip": "77594"
+    },
+    "contact": {
+        "phone": "(596)282-1909x3875",
+        "servicePhone": "800701414"
+    },
+    "birthday": "2020-29-04",
+    "ip": "175.190.46.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Who amount yeah else arm. Mission real nation term.\nReduce least what suggest. Phone finally financial single notice year involve.",
+        "bio": "Open particularly large next. Style seek treat scientist role. Daughter paper color fine player office police."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
