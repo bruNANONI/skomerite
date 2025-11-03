@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Murphy",
+    "age": 95,
+    "address": {
+        "street": "Pamela Ways",
+        "city": "Aprilberg",
+        "state": "West Virginia",
+        "zip": "75339"
+    },
+    "contact": {
+        "phone": "483.994.5988",
+        "servicePhone": "800965852"
+    },
+    "birthday": "1930-25-10",
+    "ip": "86.202.123.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Research relationship role morning two. Along meeting him environmental sell. None city apply. Teacher old hot condition second dog.",
+        "bio": "Home home executive. National late apply there.\nAbility middle rise rock husband child. Establish agreement remember appear budget. Computer draw theory policy fall land mind."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
