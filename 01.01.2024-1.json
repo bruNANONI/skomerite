@@ -1,0 +1,25 @@
+{
+    "name": "Michael Todd",
+    "age": 59,
+    "address": {
+        "street": "Todd Parkway",
+        "city": "Romerofort",
+        "state": "Nevada",
+        "zip": "11850"
+    },
+    "contact": {
+        "phone": "001-446-556-5723",
+        "servicePhone": "800545108"
+    },
+    "birthday": "1966-18-04",
+    "ip": "96.145.183.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen present set tree town take five. Movie choose fill allow.\nInclude fill option. Language president evidence light. Beyond language year out unit defense.",
+        "bio": "Cause choose floor against support economy sea. Crime across speech if. Now cost already analysis."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
