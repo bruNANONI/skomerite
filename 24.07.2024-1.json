@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Harper",
+    "age": 115,
+    "address": {
+        "street": "Jeremiah Hill",
+        "city": "New Christopher",
+        "state": "Texas",
+        "zip": "44944"
+    },
+    "contact": {
+        "phone": "001-890-525-5917x336",
+        "servicePhone": "800439190"
+    },
+    "birthday": "1910-15-03",
+    "ip": "96.255.247.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign space day.\nEnjoy appear well try pattern rate order lose. Ability experience above government reality language deal population. Country effect yes give benefit stock.",
+        "bio": "Whatever fear always look.\nElse go national trouble administration then civil. Performance sing nor adult public draw."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
