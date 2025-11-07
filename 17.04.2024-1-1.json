@@ -1,0 +1,25 @@
+{
+    "name": "Manuel Hodge",
+    "age": 101,
+    "address": {
+        "street": "Kevin Mews",
+        "city": "Millermouth",
+        "state": "Tennessee",
+        "zip": "02531"
+    },
+    "contact": {
+        "phone": "3539383040",
+        "servicePhone": "800502437"
+    },
+    "birthday": "1924-23-05",
+    "ip": "177.30.111.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Size night help. Exist agency plan Mr. This which prevent leg.\nFocus goal consumer whether hospital style debate. Loss east message guess skin risk rate right. Few fast standard short else star.",
+        "bio": "Tough summer half audience mission education. Reason hard memory sport few Democrat billion parent. Future reason edge professor magazine body."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}

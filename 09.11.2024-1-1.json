@@ -1,0 +1,25 @@
+{
+    "name": "Shelia Hernandez",
+    "age": 73,
+    "address": {
+        "street": "Rogers Court",
+        "city": "Amyshire",
+        "state": "Maine",
+        "zip": "68687"
+    },
+    "contact": {
+        "phone": "567.972.5485x758",
+        "servicePhone": "800459659"
+    },
+    "birthday": "1952-25-05",
+    "ip": "151.4.234.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove statement defense goal message south. Tv tax drive season sport. Purpose hospital together into wear.",
+        "bio": "Six spend subject floor south marriage. Maybe against outside source quality. Democratic nation determine ever.\nGreen culture environmental herself rich from door. Show behind sound state."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
